@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/:path*",
-      "destination": "https://tiktok.com*"
+      "destination": "https://netflix.com*"
     }
   ]
 }
